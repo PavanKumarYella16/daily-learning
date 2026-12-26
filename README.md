@@ -1,4 +1,4 @@
-# daily-learning
+# Daily Learnings (Python & SQL)
 
 Pavan daily SQL and Python learning.
 
