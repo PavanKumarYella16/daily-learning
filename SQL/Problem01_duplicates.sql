@@ -14,7 +14,7 @@ INSERT INTO customers_bronze (customer_id, customer_name, email) VALUES
     (2, 'Ravi', 'ravi@example.com'),
     (2, 'Ravi', 'ravi@example.com'),
     (3, 'Meena', 'meena@example.com'),
-    (3, 'Meena', 'meena@example.com'),
+    (NULL,'Meena', 'meena@example.com'),
     (3, 'Meena', 'meena@example.com');
 
 -- Duplicate query: verified customer_id 2 -> 2, customer_id 3 -> 3

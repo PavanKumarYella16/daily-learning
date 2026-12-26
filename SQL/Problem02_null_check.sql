@@ -3,6 +3,3 @@
 -- Count rows in customers_bronze where customer_id is NULL.
 
 select count(*) from customers_bronze where customer_id is null;
-
-
-
