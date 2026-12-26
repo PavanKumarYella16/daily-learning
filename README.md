@@ -9,4 +9,5 @@ Pavan daily SQL and Python learning.
 ## Progress
 | Date | Topic | File | Result |
 |---|---|---|---|
-| 2026-12-26 | Problem 01: duplicate customers | `sql/2026-12-26_problem01_duplicates.sql` | Verified in Neon: customer_id 2 -> 2, 3 -> 3 |
+| 2026-12-26 | SQL Problem01: duplicate customers | `sql/Problem01_duplicates.sql` | Verified in Neon: customer_id 2 -> 2, 3 -> 3 |
+| 2026-12-26 | Python Task01: count CSV files | `python/Task01_count_csv.py` | Output: Number of csv files: 3 |
